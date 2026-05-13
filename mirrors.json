@@ -1,0 +1,36 @@
+{
+  "revision": 2,
+  "mirrors": [
+    {
+      "url": "https://torrentclaw.com",
+      "label": "torrentclaw.com",
+      "kind": "clearnet",
+      "primary": true
+    },
+    {
+      "url": "https://torrentclaw.to",
+      "label": "torrentclaw.to",
+      "kind": "clearnet",
+      "primary": false
+    },
+    {
+      "url": "http://torrentf3aifidcsaaanmnmuhv2s53r6hqsl3zkmfidiaxainkeqk5id.onion",
+      "label": "torrentf3aifidcsaaanmnmuhv2s53r6hqsl3zkmfidiaxainkeqk5id.onion",
+      "kind": "tor",
+      "primary": false
+    }
+  ],
+  "tor": {
+    "url": "http://torrentf3aifidcsaaanmnmuhv2s53r6hqsl3zkmfidiaxainkeqk5id.onion",
+    "label": "torrentf3aifidcsaaanmnmuhv2s53r6hqsl3zkmfidiaxainkeqk5id.onion"
+  },
+  "channels": [],
+  "staticFallbacks": [
+    {
+      "label": "GitHub Pages",
+      "url": "https://torrentclaw.github.io/mirrors/",
+      "description": "Static copy of the mirror list, hosted on GitHub Pages from the torrentclaw/mirrors repo (independent infrastructure)."
+    }
+  ],
+  "updatedAt": "2026-05-13T18:16:13.577Z"
+}
